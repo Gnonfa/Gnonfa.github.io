@@ -1,5 +1,5 @@
 // Huginn Service Worker — offline-first caching
-const CACHE = 'huginn-v1';
+const CACHE = 'huginn-v2';
 
 const PRECACHE = [
   './',
